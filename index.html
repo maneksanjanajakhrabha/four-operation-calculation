@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Four Operation Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator">
+        <h1>My Calculator</h1>
+        <p>Perform four basic mathematical operations</p>
+
+        <input type="number" id="num1" placeholder="Enter first number">
+        <input type="number" id="num2" placeholder="Enter second number">
+
+        <div class="buttons">
+            <button onclick="add()">Addition (+)</button>
+            <button onclick="subtract()">Subtraction (-)</button>
+            <button onclick="multiply()">Multiplication (×)</button>
+            <button onclick="divide()">Division (÷)</button>
+        </div>
+
+        <h3 id="result">Result will appear here</h3>
+        <button class="clear" onclick="clearCalculator()">Clear</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
